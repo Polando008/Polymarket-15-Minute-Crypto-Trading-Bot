@@ -57,7 +57,6 @@ PK=0xyour_private_key_here
 FUNDER=0xyour_funder_address_here
 ```
 
-> **⚠️ Security Warning:** The `.env` file contains sensitive information. It is already included in the `.gitignore` file to prevent you from accidentally committing it to GitHub. **Never share your private key.**
 
 ## 🔧 Bot Configuration
 
