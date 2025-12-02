@@ -53,7 +53,7 @@ Your `.env` file should look like this:
 # IMPORTANT: Keep this file secure and do not share it with anyone.
 PK=0xyour_private_key_here
 
-# This is your Polymarket funder address. It's the address you deposit USDC to.
+# This is your Polymarket funder address.
 FUNDER=0xyour_funder_address_here
 ```
 
