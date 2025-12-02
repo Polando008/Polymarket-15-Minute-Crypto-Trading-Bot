@@ -1,4 +1,4 @@
-# Polymarket 15-Minute BTC Market Trader
+# Polymarket 15-Minute BTC Trading Bot 
 
 ![Python](https://img.shields.io/badge/python-3.x-blue.svg)
 
