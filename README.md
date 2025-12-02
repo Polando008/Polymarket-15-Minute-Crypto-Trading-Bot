@@ -26,8 +26,8 @@ Follow these steps to get the bot up and running.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-directory>
+git clone https://github.com/Polando008/Polymarket-15-Minute-Crypto-Trading-Bot
+cd Polymarket-15-Minute-Crypto-Trading-Bot
 ```
 
 ### 2. Install Dependencies
